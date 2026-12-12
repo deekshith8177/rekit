@@ -1,5 +1,6 @@
 # rekit
 # ReKit
+https://rekit-eco.vercel.app/
 
 AI-powered circular resource recovery platform. ReKit helps people **Reuse, Repair, Recycle and Identify** e-waste and components, and rewards verified actions with credits (the *Circular Impact Loop*).
 
