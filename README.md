@@ -60,7 +60,7 @@ Never commit these values to GitHub. Set them in Render under **Environment**.
 `GET /api/health` returns `{"ok":true, "database":"supabase", ...}` when everything is connected.
 
 ## Team
-Built by Deekshith S for a sustainability hackathon.
+Built by Deekshith S and C Darshan for a sustainability hackathon.
 
 ## License
 MIT
